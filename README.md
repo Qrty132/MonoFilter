@@ -1,5 +1,7 @@
 # MonoFilter
 
+![Proudly Made with AI - Gemini Neon](https://img.shields.io/badge/Proudly%20Made%20with%20AI-Gemini%20Neon-8E75B2?style=flat-square)
+
 System-wide monochrome (grayscale) filter tweak for legacy iOS 5 and iOS 6 devices (`armv7`), with a native Settings toggle and intensity slider.
 
 ## Features
@@ -20,3 +22,6 @@ make clean package FINALPACKAGE=1
 ```
 
 The release `.deb` (`com.epic994.monofilter`) will be generated in `packages/`.
+
+## Credits
+Proudly made with AI using **Gemini Neon**.
